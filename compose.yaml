@@ -1,0 +1,16 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: portofolio-cahyono
+    ports:
+      - "8000:80"
+    volumes:
+      - .:/var/www/html
+    environment:
+      APP_URL: http://localhost:8000
+      # Use file drivers in container to avoid SQLite lock conflicts on Windows mounts
+      SESSION_DRIVER: file
+      CACHE_STORE: file
+    restart: unless-stopped
