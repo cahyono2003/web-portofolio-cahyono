@@ -50,11 +50,11 @@
 
     <!-- Mobile Navigation Drawer -->
     <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
-        <a href="#about" data-mobile-link>About <span>01</span></a>
-        <a href="#work" data-mobile-link>Project <span>02</span></a>
-        <a href="#experience" data-mobile-link>Experience <span>03</span></a>
-        <a href="#skills" data-mobile-link>Skills <span>04</span></a>
-        <a href="#contact" data-mobile-link>Contact <span>05</span></a>
+        <a href="#about" data-mobile-link>About</a>
+        <a href="#work" data-mobile-link>Project</a>
+        <a href="#experience" data-mobile-link>Experience</a>
+        <a href="#skills" data-mobile-link>Skills</a>
+        <a href="#contact" data-mobile-link>Contact</a>
         <div style="padding-top: 1rem;">
             <a href="{{ route('cv.download') }}" class="btn btn--primary" style="width:100%;">Download CV (PDF)</a>
         </div>

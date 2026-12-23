@@ -396,20 +396,13 @@ a:focus-visible {
     pointer-events: auto;
 }
 
-.mobile-menu a {
+.mobile-menu a[data-mobile-link] {
     padding: 0.78rem 0;
     border-bottom: 1px solid var(--rule);
     font-size: 1.05rem;
     font-weight: 600;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-}
-
-.mobile-menu a span {
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    color: var(--ink-mute);
 }
 
 /* ==========================================================================
@@ -2184,6 +2177,29 @@ a.contact-item__value:hover {
 
     .slide__stage {
         padding-right: clamp(2rem, 4vw, 3rem);
+        padding-bottom: 5rem;
+    }
+
+    .side-arrow {
+        top: auto;
+        bottom: 1rem;
+        transform: none;
+    }
+
+    .side-arrow--prev {
+        left: 1rem;
+    }
+
+    .side-arrow--next {
+        right: 1rem;
+    }
+
+    .side-arrow:hover:not(:disabled) {
+        transform: scale(1.07);
+    }
+
+    .side-arrow:active:not(:disabled) {
+        transform: scale(0.96);
     }
     .hero__grid {
         grid-template-columns: 1fr;
@@ -2225,7 +2241,7 @@ a.contact-item__value:hover {
 
 @media (max-width: 720px) {
     .site-header__inner {
-        justify-content: flex-end;
+        justify-content: flex-start;
     }
 
     .nav-links,
@@ -2274,14 +2290,6 @@ a.contact-item__value:hover {
     .side-arrow {
         width: 42px;
         height: 42px;
-    }
-
-    .side-arrow--prev {
-        left: 8px;
-    }
-
-    .side-arrow--next {
-        right: 8px;
     }
 
     .back-to-top {

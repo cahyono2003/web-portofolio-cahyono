@@ -323,7 +323,7 @@
         document.getElementById('drawerPeriod').textContent = project.period;
         document.getElementById('drawerCategory').textContent = project.category_label;
         document.getElementById('drawerDomain').textContent = project.domain;
-        document.getElementById('drawerDesc').textContent = project.description;
+        document.getElementById('drawerDesc').textContent = project.overview || project.description;
 
         const featList = document.getElementById('drawerFeatures');
         featList.innerHTML = '';
